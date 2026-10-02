@@ -25,7 +25,7 @@ I'm a data analyst with **2 years of professional experience** at Cognizant in p
 
 Since transitioning fully into data analytics, I've built hands-on projects in **fraud detection, customer churn prediction, e-commerce SQL analysis**, and **retail sales dashboards** — focused on turning messy data into clear business decisions.
 
-I'm also bilingual — **JLPT N3 certified (July 2025)** and currently preparing for **JLPT N2 (July 2026)** — actively targeting data analyst roles in Japan alongside other international markets.
+I'm also bilingual — **JLPT N2 certified (July 2026)** and currently preparing for **JLPT N1** — actively targeting data analyst roles in Japan alongside other international markets.
 
 ---
 
