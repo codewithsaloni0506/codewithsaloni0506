@@ -89,7 +89,7 @@ I'm also bilingual — **JLPT N2 certified (July 2026)** and currently preparing
 
 - ✅ **Google Data Analytics Certificate** — Coursera
 - ✅ **JLPT N3** — Japanese Language Proficiency (July 2025)
-- 🔄 **JLPT N2** — In Progress (Target: July 2026)
+- 🔄 **JLPT N2** —  Japanese Language Proficiency (July 2026)
 - 🔄 **Power BI / Tableau** — Continuous upskilling
 
 ---
